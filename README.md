@@ -17,7 +17,7 @@
 | **Cargo/Vaga** |Desenvolvedor|
 | **Link da vaga** |https://www.linkedin.com/jobs/view/4497378185/ |
 | **Empresa (da vaga)** | Snef Brasil |
-| **Salário anunciado** | Sem salário anunciado. |
+| **Salário anunciado** | Entre R$ 2.700 e R$ 10.000 por mês. |
 | **Principais requisitos** | C#, Windows Forms e React SQL Server (queries e manutenção) Testes e análise de causa raiz Noções de GMUD e elaboração de relatórios Boa comunicação, organização e disposição para trabalhar em turnos. |
 
 ---
